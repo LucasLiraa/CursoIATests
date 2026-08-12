@@ -1,0 +1,227 @@
+/* -------------------------------------- */
+/* FILTROS DE PACIENTES */
+/* -------------------------------------- */
+.patientsFilterPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  padding: 20px 20px 18px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.patientsFilterTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.patientsFilterTitleArea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.patientsFilterTitleArea h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #202020;
+}
+
+.patientsFilterBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #edf3ff;
+  color: #2e5bff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.patientsFilterActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filterPrimaryButton,
+.filterSecondaryButton {
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: var(--tran-02);
+  cursor: pointer;
+}
+
+.filterPrimaryButton {
+  background: #2e5bff;
+  border: 1px solid #2e5bff;
+  color: #fff;
+}
+
+.filterPrimaryButton:hover {
+  background: #2449d8;
+  border-color: #2449d8;
+}
+
+.filterSecondaryButton {
+  background: #fff;
+  border: 1px solid #cfd6e4;
+  color: #202020;
+}
+
+.filterSecondaryButton:hover {
+  background: #f5f7fb;
+}
+
+.patientsFilterQuickRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+.patientsFilterQuickRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+  align-items: end;
+}
+
+.patientsFilterGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.patientsFilterField label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #202020;
+}
+
+.patientsFilterField input,
+.patientsFilterField select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid #cfd6e4;
+  border-radius: 12px;
+  outline: none;
+  background: #fff;
+  color: #202020;
+  font-size: 14px;
+  transition: var(--tran-02);
+}
+
+.patientsFilterField input:focus,
+.patientsFilterField select:focus {
+  border-color: #2e5bff;
+  box-shadow: 0 0 0 3px rgba(46, 91, 255, 0.12);
+}
+
+.patientsFilterFieldSearch input {
+  padding-left: 14px;
+}
+
+.patientsFilterChecks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+  padding-top: 2px;
+}
+
+.patientsCheckItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid #d9dee7;
+  border-radius: 999px;
+  background: #fafbfd;
+  font-size: 14px;
+  color: #202020;
+  cursor: pointer;
+  transition: var(--tran-02);
+}
+
+.patientsCheckItem:hover {
+  background: #f2f5fb;
+}
+
+.patientsCheckItem input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .patientsFilterQuickRow {
+    grid-template-columns: 1fr;
+  }
+
+  .patientsFilterGrid {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .patientsFilterPanel {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .patientsFilterGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .patientsFilterTop {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .patientsFilterActions {
+    width: 100%;
+  }
+
+  .filterPrimaryButton,
+  .filterSecondaryButton {
+    width: 100%;
+  }
+}
+
+.filterInputIconWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.filterInputIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.patientsFilterFieldSearch input {
+  padding-left: 40px; /* espaço pro ícone */
+}
